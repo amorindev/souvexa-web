@@ -1,0 +1,29 @@
+{
+  "name": "@keystatic/templates-astro",
+  "version": "0.0.74",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Thinkmill/keystatic/",
+    "directory": "templates/astro"
+  },
+  "dependencies": {
+    "@astrojs/markdoc": "^2.1.7",
+    "@astrojs/node": "^11.0.0",
+    "@astrojs/react": "^7.1.10",
+    "@keystatic/astro": "^6.0.0",
+    "@keystatic/core": "^0.6.10",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "astro": "^7.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  }
+}
